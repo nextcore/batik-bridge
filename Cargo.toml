@@ -1,0 +1,11 @@
+[package]
+name = "batik-bridge"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "batik_bridge"
+crate-type = ["cdylib"]
+
+[dependencies]
+# Zero heavy dependencies! Hanya std Rust untuk FFI marshalling dan delegasi ke libpakem.so
