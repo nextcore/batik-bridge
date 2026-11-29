@@ -2,6 +2,8 @@
 name = "batik-bridge"
 version = "0.1.0"
 edition = "2021"
+description = "Lightweight C-ABI FFI Bridge between Batik Runner and Pakem Core"
+license = "Apache-2.0"
 
 [lib]
 name = "batik_bridge"
